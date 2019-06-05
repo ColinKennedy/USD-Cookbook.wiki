@@ -3,7 +3,6 @@ Here's the road-map for this repository (a brain-dump of topics that sound like 
 - lofting
 - Sending notices
 - Anonymous Layers
-- customData / userProperties
 - Check for corruption - https://groups.google.com/forum/#!topic/usd-interest/q5D0maPTD2M
 - material caching / Usd_InstanceCache / Usd_ClipCache / usdskel caching
 - materials / shading
