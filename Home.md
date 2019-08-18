@@ -1,6 +1,5 @@
 Here's the road-map for this repository (a brain-dump of topics that sound like they'd be cool additions).
 
-- Guide: How to find out USD plugins / what about USD can be extended
 - Composition Arc compare & contrast - root Prim referencing vs sublayers
 - Searching USD file dependencies (without working that hard)
 - Copying & re-targeting USD assets + its dependencies recursively
