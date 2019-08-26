@@ -1,6 +1,5 @@
 Here's the road-map for this repository (a brain-dump of topics that sound like they'd be cool additions).
 
-- Searching USD file dependencies (without working that hard)
 - Copying & re-targeting USD assets + its dependencies recursively
 - Check for corruption - https://groups.google.com/forum/#!topic/usd-interest/q5D0maPTD2M
 - material caching / Usd_InstanceCache / Usd_ClipCache / usdskel caching
