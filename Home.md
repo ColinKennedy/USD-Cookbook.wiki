@@ -2,7 +2,6 @@ Here's the road-map for this repository (a brain-dump of topics that sound like 
 
 - SdfStateDelegate
 - Description:PcpPrimIndex
-- value resolution caching, using UsdAttributeQuery and UsdResolveInfo
 - UsdGeomSubset - might be something worth looking into
 - Copying & re-targeting USD assets + its dependencies recursively
 - Check for corruption - https://groups.google.com/forum/#!topic/usd-interest/q5D0maPTD2M
